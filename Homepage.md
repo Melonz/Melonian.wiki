@@ -20,7 +20,11 @@
 
 ***__Bold-Italic and underline__***
 
-`coding ayo`
+```js
+function testFunction() {
+   document.getElementById("pal").innerHTML = "meme";
+}
+```
 
 * Unordered list ayo
 * May I take your order?
