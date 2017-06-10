@@ -26,9 +26,9 @@
 </html>
 ```
 
-* Unordered list ayo
-* May I take your order?
-* Meme
+- Unordered list ayo
+- May I take your order?
+- Meme
 
 1. I don't like bees
 2. Help me clean up YouTube
