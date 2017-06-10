@@ -20,10 +20,10 @@
 
 ***__Bold-Italic and underline__***
 
-```js
-function testFunction() {
-   document.getElementById("pal").innerHTML = "meme";
-}
+```html
+<html>
+  <h1>Hello World!</h1>
+</html>
 ```
 
 * Unordered list ayo
