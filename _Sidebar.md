@@ -1,1 +1,1 @@
-See the docs at melonian.therandommelon.xyz
+See the docs at [melonian.therandommelon.xyz](melonian.therandommelon.xyz)
