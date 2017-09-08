@@ -1,1 +1,1 @@
-```© Copyright TheRandomMelon, 2017. See [the LICENSE](https://github.com/TheRandomMelon/Melonian/blob/master/LICENSE) for more information.```
+© Copyright TheRandomMelon, 2017. See [the LICENSE](https://github.com/TheRandomMelon/Melonian/blob/master/LICENSE) for more information.
